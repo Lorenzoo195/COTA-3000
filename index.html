@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COTA 3000 - Tienda de Montaña</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" href="img/logo.jpg">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="header__brand">
+      <img src="img/logo.jpg" alt="Logotipo COTA 3000" class="header__logo">
+      <span class="header__title">COTA 3000</span>
+    </a>
+
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="#destacados" class="header__link">Chaquetas</a></li>
+        <li><a href="#destacados" class="header__link">Calzado</a></li>
+        <li><a href="#destacados" class="header__link">Mochilas</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__icons">
+      <i data-lucide="menu" class="header__icon header__icon--menu"></i>
+      <i data-lucide="shopping-cart" class="header__icon"></i>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="hero">
+      <div class="hero__top">
+        <div>
+          <h1 class="hero__title">Equipamiento Alta Montaña</h1>
+          <p class="hero__subtitle">Material técnico para el Pirineo Aragonés</p>
+        </div>
+        <a href="#destacados" class="btn btn--cta">Ver colección</a>
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200" alt="Montañas del Pirineo"
+        class="hero__img">
+    </section>
+
+    <section id="destacados" class="catalog">
+      <div class="catalog__top">
+        <h2 class="catalog__title">Destacados</h2>
+        <a href="producto.html" class="btn">Ver todo</a>
+      </div>
+
+      <div class="catalog__grid">
+        <article class="card">
+          <img src="img/chaqueta-sarrio.jpg"  class="card__img">
+          <div class="card__body">
+            <h3 class="card__title">Chaqueta Pro</h3>
+            <p class="card__price">249 €</p>
+            <a href="producto.html" class="btn btn--cta">Ver detalle</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/camiseta-alfil.jpg" class="card__img">
+          <div class="card__body">
+            <h3 class="card__title">Camiseta Técnica</h3>
+            <p class="card__price">59 €</p>
+            <a href="camiseta.html" class="btn btn--cta">Ver detalle</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer__copy">&copy; 2026 COTA 3000</p>
+    <ul class="footer__links">
+      <li><a href="#" class="footer__link">Envíos</a></li>
+      <li><a href="#" class="footer__link">Contacto</a></li>
+      <li><a href="#" class="footer__link">Aviso Legal</a></li>
+    </ul>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
+</body>
+
+</html>

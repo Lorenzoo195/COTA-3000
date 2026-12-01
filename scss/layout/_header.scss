@@ -1,0 +1,70 @@
+@use '../base/variables' as *;
+
+.header {
+  background-color: $verde-pino;
+  color: $blanco-nieve;
+  padding: 15px 25px;
+  border-bottom: 4px solid $arena;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__title {
+    font-family: $fuente-titulos;
+    font-size: 24px;
+    font-weight: 700;
+    color: $arena;
+  }
+
+  &__nav {
+    display: none;
+  }
+
+  &__menu {
+    display: flex;
+    gap: 25px;
+  }
+
+  &__link:hover {
+    color: $arena;
+  }
+
+  &__icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  &__icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+
+    &:hover {
+      color: $arena;
+    }
+  }
+
+  @media (min-width: 768px) {
+    &__nav {
+      display: block;
+    }
+
+    &__icon--menu {
+      display: none;
+    }
+  }
+}

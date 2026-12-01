@@ -1,0 +1,69 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+
+.breadcrumb {
+  margin-bottom: 20px;
+  font-size: 14px;
+
+  &__link {
+    color: $verde-pino;
+    font-weight: 600;
+  }
+}
+
+.product {
+  @include flex-columna(25px);
+
+  &__img {
+    width: 100%;
+    border-radius: 5px;
+  }
+
+  &__thumbs {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  &__thumb {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #CCCCCC;
+    cursor: pointer;
+
+    &--active {
+      border: 2px solid $verde-pino;
+    }
+  }
+
+  &__price {
+    font-size: 22px;
+    font-weight: 600;
+    color: $verde-pino;
+    margin-bottom: 15px;
+  }
+
+  &__block {
+    padding: 15px 0;
+    border-top: 1px solid #DDDDDD;
+  }
+
+  &__subtitle {
+    margin-bottom: 10px;
+  }
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+
+    &__media,
+    &__info {
+      flex: 1;
+    }
+  }
+}
+
+.sizes {
+  @include flex-columna(10px);
+}

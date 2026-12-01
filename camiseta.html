@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camiseta Técnica - COTA 3000</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="header__brand">
+      <img src="img/logo.jpg" alt="Logotipo COTA 3000" class="header__logo">
+      <span class="header__title">COTA 3000</span>
+    </a>
+
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="index.html#destacados" class="header__link">Chaquetas</a></li>
+        <li><a href="index.html#destacados" class="header__link">Calzado</a></li>
+        <li><a href="index.html#destacados" class="header__link">Mochilas</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__icons">
+      <i data-lucide="menu" class="header__icon header__icon--menu"></i>
+      <i data-lucide="shopping-cart" class="header__icon"></i>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <nav class="breadcrumb">
+      <a href="index.html" class="breadcrumb__link">Inicio</a> &gt; 
+      <a href="index.html#destacados" class="breadcrumb__link">Camisetas</a> &gt; 
+      <span>Camiseta Técnica</span>
+    </nav>
+
+    <section class="product">
+      <div class="product__media">
+        <img src="img/camiseta-alfil.jpg" class="product__img">
+        <div class="product__thumbs">
+          <img src="img/camiseta-alfil.jpg" class="product__thumb product__thumb--active" onclick="cambiarFoto(this)">
+          <img src="img/camiseta-zoom.jpg"  class="product__thumb" onclick="cambiarFoto(this)">
+        </div>
+      </div>
+
+      <div class="product__info">
+        <h1 class="product__title">Camiseta Técnica</h1>
+        <p class="product__price">59 €</p>
+
+        <article class="product__block">
+          <h2 class="product__subtitle">Descripción técnica</h2>
+          <p class="product__text">Primera capa térmica de manga larga, transpirable y de secado rápido con cremallera en el cuello.</p>
+        </article>
+
+        <article class="product__block">
+          <h2 class="product__subtitle">Selector de talla</h2>
+          <div class="sizes">
+            <button type="button" class="btn">S</button>
+            <button type="button" class="btn">M</button>
+            <button type="button" class="btn">L</button>
+            <button type="button" class="btn">XL</button>
+          </div>
+        </article>
+
+        <button type="button" class="btn btn--cta btn--full">Añadir al carrito</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer__copy">&copy; 2026 COTA 3000</p>
+    <ul class="footer__links">
+      <li><a href="#" class="footer__link">Envíos</a></li>
+      <li><a href="#" class="footer__link">Contacto</a></li>
+      <li><a href="#" class="footer__link">Aviso Legal</a></li>
+    </ul>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    lucide.createIcons();
+
+    function cambiarFoto(miniatura) {
+      document.querySelector('.product__img').src = miniatura.src;
+      document.querySelector('.product__thumb--active').classList.remove('product__thumb--active');
+      miniatura.classList.add('product__thumb--active');
+    }
+  </script>
+</body>
+</html>

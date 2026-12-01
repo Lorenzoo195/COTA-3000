@@ -1,0 +1,34 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+
+.footer {
+  background-color: $verde-pino;
+  color: $blanco-nieve;
+  padding: 25px 20px;
+  margin-top: 40px;
+  @include flex-columna(15px);
+
+  &__copy {
+    color: $arena;
+    font-weight: 600;
+  }
+
+  &__links {
+    @include flex-columna(10px);
+  }
+
+  &__link:hover {
+    color: $arena;
+  }
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    &__links {
+      flex-direction: row;
+      gap: 25px;
+    }
+  }
+}
